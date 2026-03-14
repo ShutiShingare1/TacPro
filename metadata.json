@@ -1,0 +1,7 @@
+{
+  "name": "TaxPro Portal",
+  "description": "A professional income tax portal featuring tax estimation, secure document management, and expert consultation services.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
